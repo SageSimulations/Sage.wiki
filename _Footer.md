@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td><image src="ftp://pbosch@highpointsoftware.com/images/logomedium.jpg"></td>
+<td><image src="http://highpointsoftware.com/images/logomedium.jpg"></td>
 <td>
 # Highpoint Software Systems, LLC<br>
 S42 W27451 Oak Grove Lane<br>
