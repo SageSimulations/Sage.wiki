@@ -4,10 +4,10 @@ My experience with Modeling & Simulation dates back to 1990, when I built a C++ 
 
 This codebase (and the code I have written on top of it for clients of my business) is the primary focus of my business, including consultants' and employee's efforts, over the last 16 years.
 
+### [[Note to Collaborators]]
+
 ## Other Resources
 - Extensive help file, tutorials and test code. See the [Highpoint website](http://www.highpointsoftware.com/index.html)
-
-### [[Note to Editors]]
 
 ## Future Efforts: 
 - Port to .NET Core, so it can run anywhere.
