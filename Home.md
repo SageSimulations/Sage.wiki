@@ -11,6 +11,7 @@ This codebase (and the code I have written on top of it for clients of my busine
 
 ## Future Efforts: 
 - Port to .NET Core, so it can run anywhere.
+- Some tests simply confirm execution. Update them to check values.
 - Completion of the Help File (though it is presently quite thorough.)
 - Add sample code & tutorials.
 - Wiki pages discussing implementation recommendations for specific simulation types and problem domains.
