@@ -1,5 +1,3 @@
-# Note to Editors
-
 There are a number of things I'd like contributors not to focus on.
 - Naming convention
 
