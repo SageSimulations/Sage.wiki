@@ -7,6 +7,8 @@ This codebase (and the code I have written on top of it for clients of my busine
 ## Other Resources
 - Extensive help file, tutorials and test code. See the [Highpoint website](http://www.highpointsoftware.com/index.html)
 
+### [[Note to Editors]]
+
 ## Future Efforts: 
 - Port to .NET Core, so it can run anywhere.
 - Completion of the Help File (though it is presently quite thorough.)
