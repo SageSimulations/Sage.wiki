@@ -1,4 +1,4 @@
-There are a number of things I'd like folks who work on this library not to focus on. It's fine to make one or two changes, if they're in keeping with what I've written below, while working on something else, but please, let's not go hog-wild with the 
+There are a number of things I'd like folks who work on this library not to focus on. It's fine to make one or two changes, if they're in keeping with what I've written below, while working on something else, but please, let's not go hog-wild with the tweakage.
 ## Naming convention
 
 I began this under a modified Hungarian Notation. With the exception of the fact that there's not a lot of point to the type indication aspects of the notation, (i.e. m_myString is okay, where m_lpszMyString might earlier have been used) the notation is fine with me.
